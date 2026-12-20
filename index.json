@@ -1,0 +1,188 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-data-science",
+  "skill_count": 10,
+  "total_files": 106,
+  "total_bytes": 1055093,
+  "categories": {
+    "data-science": 10
+  },
+  "skills": [
+    {
+      "name": "geopandas",
+      "description": "Guidance and local audit tools for Python workflows that directly use GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O.",
+      "category": "data-science",
+      "path": "skills/data-science/geopandas",
+      "skill_md": "skills/data-science/geopandas/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "MIT",
+      "tags": [],
+      "files": 14,
+      "bytes": 151576,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "get-available-resources",
+      "description": "Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. Produces a redacted JSON snapshot and conservative planning helpers without stress tests or assuming visible host hardware is usable.",
+      "category": "data-science",
+      "path": "skills/data-science/get-available-resources",
+      "skill_md": "skills/data-science/get-available-resources/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "MIT",
+      "tags": [],
+      "files": 9,
+      "bytes": 144282,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "jupyter-notebook",
+      "description": "Iterative Python via live Jupyter kernel (hamelnb).",
+      "category": "data-science",
+      "path": "skills/data-science/jupyter-notebook",
+      "skill_md": "skills/data-science/jupyter-notebook/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "jupyter",
+        "notebook",
+        "repl",
+        "data-science",
+        "exploration",
+        "iterative"
+      ],
+      "files": 1,
+      "bytes": 6003,
+      "dirs": []
+    },
+    {
+      "name": "networkx",
+      "description": "Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX. Use when working with network/graph data structures, computing graph algorithms (shortest paths, centrality, clustering), detecting communities, generating synthetic networks (random, scale-free, small-world), reading/writing graph file formats, or drawing network topologies. Common applications include social, biological, transportation, and citation networks.",
+      "category": "data-science",
+      "path": "skills/data-science/networkx",
+      "skill_md": "skills/data-science/networkx/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "3-clause BSD license",
+      "tags": [],
+      "files": 7,
+      "bytes": 84183,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "pufferlib",
+      "description": "Version-aware guidance for PufferLib reinforcement-learning environments, vectorization, policies, PuffeRL training, evaluation, and safe checkpoint review. Covers the native 5.0 build and environment API, published 3.0.0 Gymnasium/PettingZoo adaptation, and a pinned historical 4.0 profile.",
+      "category": "data-science",
+      "path": "skills/data-science/pufferlib",
+      "skill_md": "skills/data-science/pufferlib/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "MIT",
+      "tags": [],
+      "files": 16,
+      "bytes": 145895,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "pymc",
+      "description": "Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior predictive checks, diagnostics, and PSIS-LOO model comparison. Use for probabilistic modeling and uncertainty inference in PyMC.",
+      "category": "data-science",
+      "path": "skills/data-science/pymc",
+      "skill_md": "skills/data-science/pymc/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Apache License, Version 2.0",
+      "tags": [],
+      "files": 10,
+      "bytes": 85435,
+      "dirs": [
+        "assets",
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "scikit-learn",
+      "description": "Supports machine learning in Python with scikit-learn. Applies when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model evaluation, hyperparameter tuning, preprocessing, or building ML pipelines. Provides comprehensive reference documentation for algorithms, preprocessing techniques, pipelines, and best practices.",
+      "category": "data-science",
+      "path": "skills/data-science/scikit-learn",
+      "skill_md": "skills/data-science/scikit-learn/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "BSD-3-Clause license",
+      "tags": [],
+      "files": 11,
+      "bytes": 139099,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "scvi-tools",
+      "description": "Fits probabilistic models for single-cell omics, including scVI batch integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration, and posterior differential expression. Use for generative modeling, reference mapping, multimodal analysis, or model-based uncertainty; use scanpy for standard preprocessing and exploratory analysis.",
+      "category": "data-science",
+      "path": "skills/data-science/scvi-tools",
+      "skill_md": "skills/data-science/scvi-tools/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "BSD-3-Clause license",
+      "tags": [],
+      "files": 9,
+      "bytes": 69612,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "timesfm-forecasting",
+      "description": "Performs zero-shot time-series forecasting with Google's TimesFM, including regular-grid CSV preparation, quantile forecasts, XReg covariates, and held-out evaluation. Uses the Apache-licensed TimesFM 2.5 checkpoint by default and documents the distinct TimesFM 3.0 multivariate API and weight-license requirements.",
+      "category": "data-science",
+      "path": "skills/data-science/timesfm-forecasting",
+      "skill_md": "skills/data-science/timesfm-forecasting/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Apache-2.0 license",
+      "tags": [],
+      "files": 21,
+      "bytes": 143252,
+      "dirs": [
+        "anomaly-detection",
+        "covariates-forecasting",
+        "examples",
+        "global-temperature",
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "torch-geometric",
+      "description": "Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. Use when working with torch_geometric, not for general NetworkX analytics or non-graph PyTorch models.",
+      "category": "data-science",
+      "path": "skills/data-science/torch-geometric",
+      "skill_md": "skills/data-science/torch-geometric/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "MIT license",
+      "tags": [],
+      "files": 8,
+      "bytes": 85756,
+      "dirs": [
+        "references"
+      ]
+    }
+  ]
+}
